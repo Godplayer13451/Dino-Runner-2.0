@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa78387d4dbf462c8d98000811c11839, type: 3}
+  m_Name: Fern Hollow
+  m_EditorClassIdentifier:
+  displayName: Fern Hollow
+  recordId: fern-hollow
+  backdrop: {fileID: 21300000, guid: dd06d9a4107f4f12a1075d4acac43c67, type: 3}
+  track: {fileID: 21300000, guid: ca28c27b73b14d64a30a161558c4db94, type: 3}
+  obstacles:
+  - {fileID: 5712155226698977921, guid: cf5ac3bd36fc41c89d5668fd80f831e1, type: 3}
+  - {fileID: 5712155226698977921, guid: 0210a8dfc5584bedbb2143ec5257b6d0, type: 3}
+  startingSpeed: 5.35
+  topSpeed: 8.9
+  spawnInterval: {x: 1.45, y: 2.65}
